@@ -6,6 +6,10 @@ The player controls a character that collects coins in a maze-like map. The play
 
 The player starts in the center and uses the arrow keys or WASD to move around the map to collect items. The player can also shoot by pressing the space bar. Each coin is worth one point, each ghost (shot or eaten) is worth 5 points, and each fruit is worth 10 points. Completing a level grants you an additional 100 points. The game will contain three designed levels, each one more difficult than the previous one.
 
+# Sketch
+
+![](C:\Users\cwise\OneDrive\Documents\BJU\Semester 2\CpS 209\Packing Man\Packing Man Drawing.jpg)
+
 # Levels
 
 * C-Level
