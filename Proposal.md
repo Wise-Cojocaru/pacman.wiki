@@ -8,7 +8,7 @@ The player starts in the center and uses the arrow keys or WASD to move around t
 
 # Sketch
 
-![](C:\Users\cwise\OneDrive\Documents\BJU\Semester 2\CpS 209\Packing Man\Packing Man Drawing.jpg)
+![](http://imgur.com/a/wz0vO)
 
 # Levels
 
