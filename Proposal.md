@@ -8,7 +8,7 @@ The player starts in the center and uses the arrow keys or WASD to move around t
 
 # Sketch
 
-![](http://imgur.com/a/wz0vO)
+![](https://i.imgur.com/Fh6K2Vg.jpg)
 
 # Levels
 
