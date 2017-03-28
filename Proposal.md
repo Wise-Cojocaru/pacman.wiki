@@ -22,12 +22,14 @@ The player starts in the center and uses the arrow keys or WASD to move around t
   * Difficulty Levels
   * Cheat mode
   * Help screen
-  * Model View separation
+  * Basic Ghost AI
 * B-Level
   * Load/Save functionality
-  * Animation and sound
+  * Animation
 * A-Level
-  * Cross platform build
-  * Customizable Pacman
+  * Advanced Ghost AI
+  * Sound
 * Bonus
+  * Cross platform build  
   * Networked multiuser capability
+  * Customizable Pacman
