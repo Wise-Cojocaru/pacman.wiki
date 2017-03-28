@@ -32,4 +32,4 @@ The player starts in the center and uses the arrow keys or WASD to move around t
 * Bonus
   * Cross platform build  
   * Networked multiuser capability
-  * Customizable Pacman
+  * Customizable Pacman Colors
