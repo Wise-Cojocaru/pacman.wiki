@@ -1,30 +1,27 @@
 ## Alpha - Due April 5, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Player movability**|Required|Wise|Not started|
-|**Basic Ghost AI**|Required|Cojocaru|Not started|
+|**Player Movability**|Required|Wise|Not Started|
+|**Basic Ghost AI**|Required|Cojocaru|Not Started|
 |**Title screen**|Required|Cojocaru|In Progress|
-|**About screen**|Required|Wise|Not started|
-|****||||
-|****||||
-|****||||
-|****||||
+|**About screen**|Required|Wise|Not Started|
 
 ## Beta - Due April 12, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Load/Save Functionality**||||
-|****||||
-|****||||
-|****||||
-|****||||
-|****||||
+|**Collision detection**|Required|Cojocaru|Not Started|
+|**Levels Loading Items**|Required|Wise|Not Started|
+|**Load/Save Functionality**|Optional|Cojocaru/Wise|Not Started|
+|**Scoring**|Required|Wise|Not Started|
+|**Cheat Mode**|Required|Wise|Not Started|
+|**Animation**|Optional|Cojocaru|Not Started|
+|**Sound**|Optional|Cojocaru|Not Started|
 
 ## Release Candidate - Due April 19, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|****||||
-|****||||
+|**Advanced Ghost AI**|Optional|Cojocaru|Not Started|
+|**Customizable Pacman**|Optional|Wise|Not Started|
 |****||||
 |****||||
 |****||||
