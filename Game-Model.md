@@ -77,3 +77,12 @@ This class implements a cell of the maze object.
 ### Methods
 * **Move()** Moves the tile to a diferent position based on Direction.
 * **UndoMove()** Undoes the move.
+
+***
+## Ghost
+This class inherits from Tile and defines additional properties specific to ghosts
+### Variables
+* **Vulnerable** If pacman eats the special fruit that makes ghosts vulnerable to being eaten.
+### Methods
+* **Follow()** Moves the ghost to the specific tile following the path computed by ShortestPathTo(Position p)
+* **ShortestPathTo(Position P)** Computest the shortest path to Position P
