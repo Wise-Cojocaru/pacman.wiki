@@ -6,7 +6,7 @@ While in the title screen, the user can select from the following options:
 * Start Game
 * Customize - allows player to change color of his Pacman
 * Help - displays help screen with instructions on how to play game
-* About - displays names of game creators
+* About - displays names of game creators as well as the game version number
 * Exit
 
 ## Controls
