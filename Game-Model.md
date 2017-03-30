@@ -61,3 +61,19 @@ This method creates a Map object and populates its Maze property with the maze f
 
 * **MovePacman()**
 This method moves pacman to the next tile in the direction Pacman.Direction. It also checks for collision and calls appropriate methods depending with what type of Tile it is colliding.
+
+*** 
+## Tile
+This class implements a cell of the maze object.
+
+### Variables
+* **Position** Holds the coordinates of the tile on the maze
+* **Direction** Holds the direction of the tile. Because the pacman and the ghosts inherit from tile, they can have direction of movement.
+* **isMoving** Is a flag that tells if the tile is moving or not.
+* **Speed** Holds the speed of the tile
+* **Type** Holds the type of the tile. Because Pacman and the Ghosts are tiles too, it is important to know what kind of tiles they are. 
+* **Value** If the tile is a Dot or a Ghost, it has a value. If pacman "eats" it, his score goes up by Value
+
+### Methods
+* **Move()** Moves the tile to a diferent position based on Direction.
+* **UndoMove()** Undoes the move.
