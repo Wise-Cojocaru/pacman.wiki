@@ -14,6 +14,7 @@
 |**Load/Save Functionality**|Optional|Cojocaru/Wise|Not Started|
 |**Scoring**|Required|Wise|Not Started|
 |**Cheat Mode**|Required|Wise|Not Started|
+|**End game detection**|Required|Cojocaru|Not Started|
 |**Animation**|Optional|Cojocaru|Not Started|
 |**Sound**|Optional|Cojocaru|Not Started|
 
