@@ -40,3 +40,26 @@ This method is responsible for calling GameController's MovePacman and MoveGhost
 * **PlaceOnCanvas(Position P, UIElement element)**
 
 This method places element on the canvas.
+
+## GameController
+***
+This class implements the game logic. Holds references to maps, characters and all the other variables that the game relies on. 
+### Instance Variables
+* **Characters** 
+This dictionary stores as values pacman and ghosts' model objects.
+* **Dots**
+This list stores all the dots' model objects
+* **Maps** 
+This list stores all the game maps.
+* **Blinky to Pinky**
+These properties hold reference to each individual game character (for code readability)
+* **GameState**
+This property stores the current game state (Playing, GameOver)
+
+***
+### Methods
+* **Init()**
+This method calls LoadMap(string) and sets the Pacman to Pinky properties.
+
+* **LoadMap(string path)**
+This method creates a Map object and populates its Maze property with the maze from file.
