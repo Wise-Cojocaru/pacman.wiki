@@ -45,3 +45,6 @@ Each level is identical to the previous level with the exception of color scheme
 
 ## Customizable Pacman
 In the customization menu, the user can change the color of his Pacman to one of a few predetermined colors.
+
+## Loading and Saving
+When the user saves the game, the positions of all of the uneaten gold items, fruit, ghosts, and Pacman will be saved. The direction that the ghosts and Pacman are facing will also be saved.
