@@ -3,8 +3,9 @@
 |--------|------------|---------|------|
 |**Player Movability**|Required|Wise|Not Started|
 |**Basic Ghost AI**|Required|Cojocaru|Not Started|
-|**Title screen**|Required|Cojocaru|In Progress|
-|**About screen**|Required|Wise|Not Started|
+|**Title Screen**|Required|Cojocaru|In Progress|
+|**About Screen**|Required|Wise|Not Started|
+|**Help Screen**|Required|Wise|Not Started|
 
 ## Beta - Due April 12, 2017
 | Feature|Feature Type|Developer|Status|
