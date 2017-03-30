@@ -19,7 +19,7 @@ This list holds the references to all the UIElements of the dots that we have on
 * **TimeSpan delay**
 This holds the amount of time between each function call.
 
-***
+
 ### Methods
 * **GamePage()**
 This constructor calls GameController.Init() and GamePage.Init()
@@ -35,7 +35,7 @@ This method is responsible for calling GameController's MovePacman and MoveGhost
 
 * **PlaceOnCanvas(Position P, UIElement element)**
 This method places element on the canvas.
-
+***
 ## GameController
 
 This class implements the game logic. Holds references to maps, characters and all the other variables that the game relies on. 
