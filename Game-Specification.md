@@ -33,3 +33,9 @@ In all difficulties, the ghosts are slow on level one, normal speed on level two
   * While in hard mode, the ghosts almost always track the player succesfully. Gun shots by the ghosts are frequent and are likely to occur when the player is in front of them.
 * Impossible Mode
   * While in impossible mode, the ghosts always track the player successfully and always shoot when the player is in front of them.
+
+## Levels
+Each level is identical to the previous level with the exception of color scheme. As the levels progress, the ghosts get faster.
+
+## Customizable Pacman
+In the customization menu, the user can change the color of his Pacman to one of a few predetermined colors.
