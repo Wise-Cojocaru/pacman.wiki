@@ -22,7 +22,4 @@
 |--------|------------|---------|------|
 |**Advanced Ghost AI**|Optional|Cojocaru|Not Started|
 |**Customizable Pacman**|Optional|Wise|Not Started|
-|****||||
-|****||||
-|****||||
-|****||||
+|**Networked multiuser capability**|Optional|?|Not Started|
