@@ -15,8 +15,7 @@
 |**Scoring**|Required|Wise|Not Started|
 |**Cheat Mode**|Required|Wise|Not Started|
 |**End game detection**|Required|Cojocaru|Not Started|
-|**Animation**|Optional|Cojocaru|Not Started|
-|**Sound**|Optional|Cojocaru|Not Started|
+|**Animation and Sound**|Optional|Cojocaru|Not Started|
 
 ## Release Candidate - Due April 19, 2017
 | Feature|Feature Type|Developer|Status|
