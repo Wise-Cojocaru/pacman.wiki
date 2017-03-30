@@ -1,4 +1,4 @@
-**Wise's Journal**
+# Wise's Journal
 
 | Date|Tasks Accomplished|Time Spent|
 |--------|------------------------------|--------|
