@@ -1,13 +1,13 @@
-## Diagram
+# Diagram
 ***
 
 ![](https://github.com/Wise-Cojocaru/pacman/blob/master/Diagram.png)
 
-### GamePage
+## GamePage
 ***
 The GamePage class links the View with the Model classes. It handles user key presses, updates the model with the player's inputs. It also holds a reference to the GameController and invokes it's Init() function when the game should start.
 
-## Instance Variables
+### Instance Variables
 * **GameController controller**
 This variable holds a reference to an instance of GameController class
 * **dispatcherTimer**
@@ -19,8 +19,8 @@ This list holds the references to all the UIElements of the dots that we have on
 * **TimeSpan delay**
 This holds the amount of time between each function call.
 
-
-
+***
+### Methods
 * **GamePage()**
 
 This constructor calls GameController.Init() and GamePage.Init()
