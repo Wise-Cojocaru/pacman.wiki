@@ -7,6 +7,20 @@
 ***
 The GamePage class links the View with the Model classes. It handles user key presses, updates the model with the player's inputs. It also holds a reference to the GameController and invokes it's Init() function when the game should start.
 
+## Instance Variables
+* **GameController controller**
+This variable holds a reference to an instance of GameController class
+* **dispatcherTimer**
+This variable references a DispacherTimer.
+* **Dictionary<ObjectType, UIElement> UICharacters**
+This dictionary contains as values all the UIElements of the characters that we have in the game (pacman, ghosts). As keys, uses the ObjectType enumeration which has values like Pacman, Blinky, Pinky, Inky etc. In this way, it is easier to retrieve the appropriate object from a collection of objects.
+* **List<UIElement> UIDots**
+This list holds the references to all the UIElements of the dots that we have on the map.
+* **TimeSpan delay**
+This holds the amount of time between each function call.
+
+
+
 * **GamePage()**
 
 This constructor calls GameController.Init() and GamePage.Init()
