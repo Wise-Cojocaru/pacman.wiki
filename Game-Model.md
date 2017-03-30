@@ -1,10 +1,10 @@
 # Diagram
-***
+
 
 ![](https://github.com/Wise-Cojocaru/pacman/blob/master/Diagram.png)
 
 ## GamePage
-***
+
 The GamePage class links the View with the Model classes. It handles user key presses, updates the model with the player's inputs. It also holds a reference to the GameController and invokes it's Init() function when the game should start.
 
 ### Instance Variables
@@ -37,7 +37,7 @@ This method is responsible for calling GameController's MovePacman and MoveGhost
 This method places element on the canvas.
 
 ## GameController
-***
+
 This class implements the game logic. Holds references to maps, characters and all the other variables that the game relies on. 
 ### Instance Variables
 * **Characters** 
@@ -51,7 +51,7 @@ These properties hold reference to each individual game character (for code read
 * **GameState**
 This property stores the current game state (Playing, GameOver)
 
-***
+
 ### Methods
 * **Init()**
 This method calls LoadMap(string) and sets the Pacman to Pinky properties.
