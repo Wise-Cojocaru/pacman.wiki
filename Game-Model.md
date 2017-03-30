@@ -58,3 +58,6 @@ This method calls LoadMap(string) and sets the Pacman to Pinky properties.
 
 * **LoadMap(string path)**
 This method creates a Map object and populates its Maze property with the maze from file.
+
+* **MovePacman()**
+This method moves pacman to the next tile in the direction Pacman.Direction. It also checks for collision and calls appropriate methods depending with what type of Tile it is colliding.
