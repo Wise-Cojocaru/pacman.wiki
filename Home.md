@@ -1,5 +1,6 @@
 Welcome to the Packing Man wiki!
 
 [Proposal](https://github.com/Wise-Cojocaru/pacman/wiki/Proposal)  
-[Game Specification](https://github.com/Wise-Cojocaru/pacman/wiki/Game-Specification)  
+[Game Specification](https://github.com/Wise-Cojocaru/pacman/wiki/Game-Specification) 
+[Game Model](https://github.com/Wise-Cojocaru/pacman/wiki/Game-Model) 
 [Road Map](https://github.com/Wise-Cojocaru/pacman/wiki/Road-Map)
