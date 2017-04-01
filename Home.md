@@ -7,3 +7,5 @@ Welcome to the Packing Man wiki!
 [Game Model](https://github.com/Wise-Cojocaru/pacman/wiki/Game-Model) 
 
 [Road Map](https://github.com/Wise-Cojocaru/pacman/wiki/Road-Map)
+
+[Serialization Design](https://github.com/Wise-Cojocaru/pacman/wiki/Serialization-Design)
