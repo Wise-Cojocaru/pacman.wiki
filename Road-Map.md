@@ -1,7 +1,7 @@
 ## Alpha - Due April 5, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Player Movability**|Required|Wise|In Progress|
+|**Player Movability**|Required|Cojocaru|Done|
 |**Basic Ghost AI**|Required|Cojocaru|Not Started|
 |**Title Screen**|Required|Cojocaru|In Progress|
 |**About Screen**|Required|Wise|Not Started|
