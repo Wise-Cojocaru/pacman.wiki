@@ -12,7 +12,7 @@
 |--------|------------|---------|------|
 |**Collision detection**|Required|Cojocaru|In Progress|
 |**Levels Loading Items**|Required|Wise|Not Started|
-|**Load/Save Functionality**|Optional|Cojocaru/Wise|In Progress|
+|**Load/Save Functionality**|Optional|Wise|In Progress|
 |**Scoring**|Required|Wise|Not Started|
 |**Cheat Mode**|Required|Wise|Not Started|
 |**End game detection**|Required|Cojocaru|Not Started|
