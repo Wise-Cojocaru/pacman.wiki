@@ -3,17 +3,17 @@
 |--------|------------|---------|------|
 |**Player Movability**|Required|Cojocaru|Done|
 |**Basic Ghost AI**|Required|Cojocaru|Not Started|
-|**Title Screen**|Required|Cojocaru|In Progress|
-|**About Screen**|Required|Wise|Not Started|
-|**Help Screen**|Required|Wise|Not Started|
+|**Title Screen**|Required|Wise|Done|
+|**About Screen**|Required|Wise|Done|
+|**Help Screen**|Required|Wise|Done|
 
 ## Beta - Due April 12, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Collision detection**|Required|Cojocaru|In Progress|
-|**Levels Loading Items**|Required|Wise|Not Started|
+|**Levels Loading Items**|Required|Wise|In Progress|
 |**Load/Save Functionality**|Optional|Wise|In Progress|
-|**Scoring**|Required|Wise|Not Started|
+|**Scoring**|Required|Wise|In Progress|
 |**Cheat Mode**|Required|Wise|Not Started|
 |**End game detection**|Required|Cojocaru|Not Started|
 |**Animation and Sound**|Optional|Cojocaru|In Progress|
