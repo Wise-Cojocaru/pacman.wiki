@@ -2,7 +2,7 @@
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Player Movability**|Required|Cojocaru|Done|
-|**End game detection**|Required|Cojocaru|In Progress|
+|**End game detection**|Required|Cojocaru|Done|
 |**Title Screen**|Required|Wise|Done|
 |**About Screen**|Required|Wise|Done|
 |**Help Screen**|Required|Wise|Done|
