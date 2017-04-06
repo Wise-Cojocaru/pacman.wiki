@@ -6,7 +6,7 @@
 |**Title Screen**|Required|Wise|Done|
 |**About Screen**|Required|Wise|Done|
 |**Help Screen**|Required|Wise|Done|
-|**Collision detection**|Required|Cojocaru|In Progress|
+|**Collision detection**|Required|Cojocaru|Done|
 |**Animation**|Optional|Cojocaru|Done|
 
 ## Beta - Due April 12, 2017
