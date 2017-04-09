@@ -12,7 +12,7 @@
 ## Beta - Due April 12, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Basic Ghost AI**|Required|Cojocaru|Not Started|
+|**Basic Ghost AI**|Required|Cojocaru|Done|
 |**Levels Loading Items**|Required|Wise|In Progress|
 |**Load/Save Functionality**|Optional|Wise|In Progress|
 |**Scoring**|Required|Wise|In Progress|
@@ -22,6 +22,5 @@
 ## Release Candidate - Due April 19, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Advanced Ghost AI**|Optional|Cojocaru|Not Started|
 |**Customizable Pacman**|Optional|Wise|Not Started|
 |**Networked multiuser capability**|Optional|?|Not Started|
