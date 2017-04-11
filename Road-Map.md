@@ -17,7 +17,7 @@
 |**Load/Save Functionality**|Optional|Wise|In Progress|
 |**Scoring**|Required|Wise|In Progress|
 |**Cheat Mode**|Required|Wise|Not Started|
-|**Animation and Sound**|Optional|Cojocaru|In Progress|
+|**Animation and Sound**|Optional|Cojocaru|Done|
 
 ## Release Candidate - Due April 19, 2017
 | Feature|Feature Type|Developer|Status|
