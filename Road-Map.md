@@ -15,8 +15,8 @@
 |**Basic Ghost AI**|Required|Cojocaru|Done|
 |**Levels Loading Items**|Required|Wise|In Progress|
 |**Load/Save Functionality**|Optional|Wise|In Progress|
-|**Scoring**|Required|Wise|In Progress|
-|**Cheat Mode**|Required|Wise|Not Started|
+|**Scoring**|Required|Wise|Done|
+|**Cheat Mode**|Required|Wise|In Progress|
 |**Animation and Sound**|Optional|Cojocaru|Done|
 
 ## Release Candidate - Due April 19, 2017
