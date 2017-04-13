@@ -7,3 +7,7 @@
 | **March 30, 2017**| Implemented the map and the collision system |5 hours|
 | **March 31, 2017**| Fixed the collision system |2 hours|
 | **April 5th, 2017**| Implemented collision with dots, the scoring system |3.5 hours|
+| **April 7th, 2017**| Fixed pacman movement and implemented ghost ai movement |4 hours|
+| **April 8th, 2017**| Implemented collision with the ghosts and finalized end game detection|4 hours|
+| **April 8th, 2017**| Added fruits that makes ghosts vulnerable |1 hours|
+| **April 10th, 2017**| Added sounds |1 hours|
