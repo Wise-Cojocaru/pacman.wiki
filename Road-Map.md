@@ -23,4 +23,4 @@
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Customizable Pacman**|Optional|Wise|Not Started|
-|**Networked multiuser capability**|Optional|?|Not Started|
+|**Networked multiuser capability**|Optional|Cojocaru|Not Started|
