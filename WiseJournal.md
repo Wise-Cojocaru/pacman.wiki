@@ -7,4 +7,10 @@
 | **March 30, 2017**| Created road map|1 hour|
 | **March 31, 2017**| Created basic unit tests for core classes|3 hours|
 | **April 3, 2017**| Added dots to map. Fixed many git conflicts|2 hours|
-| **April 5, 2017**| Designed and added title, help, and about screens|3 hour|
+| **April 5, 2017**| Designed and added title, help, and about screens|3 hours|
+| **April 10, 2017**| Made cheat mode, scoring, and worked on some visual elements|3 hours|
+| **April 11, 2017**| Worked on serialization (mostly trying to fix an error to no avail)|3 hours|
+| **April 12, 2017**| Worked more on serialization and file error (not fixed yet); also worked on a few visual elements|3 hours|
+
+
+
