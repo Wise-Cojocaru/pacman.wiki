@@ -23,4 +23,4 @@
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Customizable Pacman**|Optional|Wise|Not Started|
-|**Networked multiuser capability**|Optional|Cojocaru|Not Started|
+|**Shooting Ghosts**|Optional|Cojocaru|Not Started|
