@@ -13,14 +13,14 @@
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Basic Ghost AI**|Required|Cojocaru|Done|
-|**Levels Loading Items**|Required|Wise|In Progress|
+|**Levels Loading Items**|Required|Wise|Done|
 |**Load/Save Functionality**|Optional|Wise|In Progress|
 |**Scoring**|Required|Wise|Done|
-|**Cheat Mode**|Required|Wise|In Progress|
+|**Cheat Mode**|Required|Wise|Done|
 |**Animation and Sound**|Optional|Cojocaru|Done|
 
 ## Release Candidate - Due April 19, 2017
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
-|**Customizable Pacman**|Optional|Wise|Not Started|
+|**Customizable Pacman**|Optional|Wise|Done|
 |**Shooting Ghosts**|Optional|Cojocaru|Not Started|
