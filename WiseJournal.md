@@ -11,6 +11,10 @@
 | **April 10, 2017**| Made cheat mode, scoring, and worked on some visual elements|3 hours|
 | **April 11, 2017**| Worked on serialization (mostly trying to fix an error to no avail)|3 hours|
 | **April 12, 2017**| Worked more on serialization and file error (not fixed yet); also worked on a few visual elements|3 hours|
+| **April 13, 2017**| Added customizable Pacman functionality|5 hours|
+| **April 14, 2017**| Fixed bug with Pacman color|1 hour|
+| **April 16, 2017**| Worked on deserialization|2 hours|
+| **April 19, 2017**| Worked on finishing load/save functionality|6 hours|
 
 
 
