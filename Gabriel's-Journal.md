@@ -11,3 +11,4 @@
 | **April 8th, 2017**| Implemented collision with the ghosts and finalized end game detection|4 hours|
 | **April 8th, 2017**| Added fruits that makes ghosts vulnerable |1 hours|
 | **April 10th, 2017**| Added sounds |1 hours|
+| **April 18th, 2017**| Worked on collision and some bug fixing |3 hours|
