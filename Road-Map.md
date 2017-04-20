@@ -23,4 +23,4 @@
 | Feature|Feature Type|Developer|Status|
 |--------|------------|---------|------|
 |**Customizable Pacman**|Optional|Wise|Done|
-|**Shooting Ghosts**|Optional|Cojocaru|Not Started|
+|**Shooting Ghosts**|Optional|Cojocaru|Done|
