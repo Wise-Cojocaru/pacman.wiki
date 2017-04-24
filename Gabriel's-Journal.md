@@ -12,3 +12,5 @@
 | **April 8th, 2017**| Added fruits that makes ghosts vulnerable |1 hours|
 | **April 10th, 2017**| Added sounds |1 hours|
 | **April 18th, 2017**| Worked on collision and some bug fixing |3 hours|
+| **April 22th, 2017**| Fixed some other bugs, added comments |5 hours|
+| **April *th, 2017**| Total unreported time that I might have spent on the game (thinking, reading instructions etc.) |4 hours|
