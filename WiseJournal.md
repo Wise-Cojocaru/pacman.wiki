@@ -15,7 +15,7 @@
 | **April 14, 2017**| Fixed bug with Pacman color|1 hour|
 | **April 16, 2017**| Worked on deserialization|2 hours|
 | **April 19, 2017**| Worked on finishing load/save functionality|6 hours|
-| **April 23, 2017**| Added comments to methods and instance variables in view layer. Also fixed game loading bugs. |3 hours|
+| **April 23, 2017**| Added comments to methods and instance variables in view layer. Also fixed game loading bugs and a couple background pictures. |3 hours|
 
 
 
