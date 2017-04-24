@@ -14,7 +14,7 @@
 |--------|------------|---------|------|
 |**Basic Ghost AI**|Required|Cojocaru|Done|
 |**Levels Loading Items**|Required|Wise|Done|
-|**Load/Save Functionality**|Optional|Wise|In Progress|
+|**Load/Save Functionality**|Optional|Wise|Done|
 |**Scoring**|Required|Wise|Done|
 |**Cheat Mode**|Required|Wise|Done|
 |**Animation and Sound**|Optional|Cojocaru|Done|
