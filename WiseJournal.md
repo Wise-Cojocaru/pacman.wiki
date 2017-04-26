@@ -16,6 +16,7 @@
 | **April 16, 2017**| Worked on deserialization|2 hours|
 | **April 19, 2017**| Worked on finishing load/save functionality|6 hours|
 | **April 23, 2017**| Added comments to methods and instance variables in view layer. Also fixed game loading bugs and a couple background pictures. |3 hours|
+| Total Time| |38 hours|
 
 
 
